@@ -1,1 +1,0 @@
-/data/data/com.termux/files/usr/bin/c++ -O2 -g -DNDEBUG -Xlinker --dependency-file=CMakeFiles/test_audit_log.dir/link.d CMakeFiles/test_audit_log.dir/tests/test_audit_log.cpp.o -o test_audit_log  libamr_core.a /data/data/com.termux/files/usr/lib/libcrypto.so
