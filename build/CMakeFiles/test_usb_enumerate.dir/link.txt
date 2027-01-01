@@ -1,0 +1,1 @@
+/data/data/com.termux/files/usr/bin/c++ -O2 -g -DNDEBUG -Xlinker --dependency-file=CMakeFiles/test_usb_enumerate.dir/link.d CMakeFiles/test_usb_enumerate.dir/tests/test_usb_enumerate.cpp.o -o test_usb_enumerate  libamr_core.a /data/data/com.termux/files/usr/lib/libcrypto.so

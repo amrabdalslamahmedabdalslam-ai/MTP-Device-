@@ -1,0 +1,12 @@
+root_bridge 18 0.0162641
+safety_gate 18 0.000583776
+audit_log 17 0.000811762
+usb_enumerate 16 0.05418
+boot_mode_detect 16 0.000753324
+adb_module 9 0.517517
+mtp_module 8 1.42518
+crypto 7 0.00830428
+consent 6 0.0123804
+backup_engine 3 1.8997
+restore 2 2.85948
+---

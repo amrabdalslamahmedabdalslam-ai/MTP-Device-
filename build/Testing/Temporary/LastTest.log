@@ -1,0 +1,201 @@
+Start testing: Jan 01 14:42 EET
+----------------------------------------------------------
+1/11 Testing: root_bridge
+1/11 Test: root_bridge
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_root_bridge"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"root_bridge" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+root_bridge: passed=15 failed=0
+<end of output>
+Test time =   0.29 sec
+----------------------------------------------------------
+Test Passed.
+"root_bridge" end time: Jan 01 14:42 EET
+"root_bridge" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/11 Testing: safety_gate
+2/11 Test: safety_gate
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_safety_gate"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"safety_gate" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+safety_gate: passed=42 failed=0
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"safety_gate" end time: Jan 01 14:42 EET
+"safety_gate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/11 Testing: audit_log
+3/11 Test: audit_log
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_audit_log"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"audit_log" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+audit_log: passed=19 failed=0
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"audit_log" end time: Jan 01 14:42 EET
+"audit_log" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/11 Testing: usb_enumerate
+4/11 Test: usb_enumerate
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_usb_enumerate"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"usb_enumerate" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+USB devices: 2
+  /sys/bus/usb/devices/1-1 04e8:6860 'SAMSUNG_Android'
+  /sys/bus/usb/devices/usb1 1d6b:0002 'MUSB HDRC host driver' [ROOT_HUB]
+Root hubs: 1
+usb_enumerate: passed=10 failed=0
+<end of output>
+Test time =   0.87 sec
+----------------------------------------------------------
+Test Passed.
+"usb_enumerate" end time: Jan 01 14:42 EET
+"usb_enumerate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/11 Testing: boot_mode_detect
+5/11 Test: boot_mode_detect
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_boot_mode_detect"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"boot_mode_detect" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+boot_mode_detect: passed=28 failed=0
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"boot_mode_detect" end time: Jan 01 14:42 EET
+"boot_mode_detect" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/11 Testing: adb_module
+6/11 Test: adb_module
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_adb_module"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"adb_module" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+ro.build.version.release = 15
+ro.serialno = R9KX5033WBB
+audit lines: 5
+test_adb_module: passed=23 failed=0
+<end of output>
+Test time =   4.66 sec
+----------------------------------------------------------
+Test Passed.
+"adb_module" end time: Jan 01 14:42 EET
+"adb_module" time elapsed: 00:00:04
+----------------------------------------------------------
+
+7/11 Testing: mtp_module
+7/11 Test: mtp_module
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_mtp_module"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"mtp_module" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+detected: Samsung Galaxy models (MTP) (04e8:6860)
+folders: 666
+files: total=100 bytes=7549471 sample=3 capped=yes
+audit lines: 3
+test_mtp_module: passed=20 failed=0
+<end of output>
+Test time =  11.40 sec
+----------------------------------------------------------
+Test Passed.
+"mtp_module" end time: Jan 01 14:42 EET
+"mtp_module" time elapsed: 00:00:11
+----------------------------------------------------------
+
+8/11 Testing: crypto
+8/11 Test: crypto
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_crypto"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"crypto" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+PBKDF2(1) = 120fb6cffcf8b32c43e7225256c4f837a86548c92ccc35480805987cb70be17b
+PBKDF2(2) = ae4d0c95af6b46d32d0adff928f06dd02a303f8ef3c251dfd6e2d85a95474c43
+test_crypto: passed=39 failed=0
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"crypto" end time: Jan 01 14:42 EET
+"crypto" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/11 Testing: consent
+9/11 Test: consent
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_consent"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"consent" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+test_consent: passed=47 failed=0
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"consent" end time: Jan 01 14:42 EET
+"consent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/11 Testing: backup_engine
+10/11 Test: backup_engine
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_backup_engine"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"backup_engine" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+backup: ok=1 files=1 bytes_plain=56 bytes_enc=56 skipped=0 reason=''
+verify: ok=1 verified=1 failed=0
+verify_with_password: ok=1 verified=1 failed=0
+tiny_max: ok=0 skipped=1
+test_backup_engine: passed=23 failed=0
+<end of output>
+Test time =   5.70 sec
+----------------------------------------------------------
+Test Passed.
+"backup_engine" end time: Jan 01 14:42 EET
+"backup_engine" time elapsed: 00:00:05
+----------------------------------------------------------
+
+11/11 Testing: restore
+11/11 Test: restore
+Command: "/data/data/com.termux/files/home/MTP-Device-/build/test_restore"
+Directory: /data/data/com.termux/files/home/MTP-Device-/build
+"restore" start time: Jan 01 14:42 EET
+Output:
+----------------------------------------------------------
+backup: ok=1 files=1 bytes=56
+restore: ok=1 files=1 failed=0 bytes=56
+content match: orig_len=56 restored_len=56
+wrong_password: ok=0 failed=1
+nested_dir: ok=1
+test_restore: passed=19 failed=0
+<end of output>
+Test time =   5.72 sec
+----------------------------------------------------------
+Test Passed.
+"restore" end time: Jan 01 14:42 EET
+"restore" time elapsed: 00:00:05
+----------------------------------------------------------
+
+End testing: Jan 01 14:42 EET

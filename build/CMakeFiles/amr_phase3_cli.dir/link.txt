@@ -1,0 +1,1 @@
+/data/data/com.termux/files/usr/bin/c++ -O2 -g -DNDEBUG -Xlinker --dependency-file=CMakeFiles/amr_phase3_cli.dir/link.d CMakeFiles/amr_phase3_cli.dir/tools/amr_phase3_cli.cpp.o -o amr_phase3_cli  libamr_core.a /data/data/com.termux/files/usr/lib/libcrypto.so

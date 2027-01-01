@@ -1,0 +1,2 @@
+/data/data/com.termux/files/usr/bin/llvm-ar qc libamr_core.a CMakeFiles/amr_core.dir/src/root_bridge.cpp.o CMakeFiles/amr_core.dir/src/safety_gate.cpp.o CMakeFiles/amr_core.dir/src/audit_log.cpp.o CMakeFiles/amr_core.dir/src/usb_enumerate.cpp.o CMakeFiles/amr_core.dir/src/boot_mode_detect.cpp.o CMakeFiles/amr_core.dir/src/adb_module.cpp.o CMakeFiles/amr_core.dir/src/mtp_module.cpp.o CMakeFiles/amr_core.dir/src/crypto.cpp.o CMakeFiles/amr_core.dir/src/consent.cpp.o CMakeFiles/amr_core.dir/src/backup_engine.cpp.o
+/data/data/com.termux/files/usr/bin/llvm-ranlib libamr_core.a

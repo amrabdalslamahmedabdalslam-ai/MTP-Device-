@@ -1,0 +1,1 @@
+/data/data/com.termux/files/usr/bin/c++ -O2 -g -DNDEBUG -Xlinker --dependency-file=CMakeFiles/test_backup_engine.dir/link.d CMakeFiles/test_backup_engine.dir/tests/test_backup_engine.cpp.o -o test_backup_engine  libamr_core.a /data/data/com.termux/files/usr/lib/libcrypto.so
