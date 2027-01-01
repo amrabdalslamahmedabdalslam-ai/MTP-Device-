@@ -1,5 +1,6 @@
 #include <amr/adb_module.hpp>
 #include <amr/root_bridge.hpp>
+#include <amr/test_helpers.hpp>
 #include <amr/safety_gate.hpp>
 #include <amr/audit_log.hpp>
 
@@ -23,6 +24,10 @@ static std::string tmpdir() {
 }
 
 int main() {
+    if (!amr::test::require_target("R9KX5033WBB", "test_adb_module")) {
+        return 77;
+    }
+
     amr::RootBridge rb;
     amr::SafetyGate sg;
     std::string log_path = tmpdir() + "/amr_test_adb_audit.log";

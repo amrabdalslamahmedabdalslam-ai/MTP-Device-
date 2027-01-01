@@ -4,6 +4,7 @@
 #include <amr/safety_gate.hpp>
 #include <amr/audit_log.hpp>
 #include <amr/root_bridge.hpp>
+#include <amr/test_helpers.hpp>
 
 #include <cstdio>
 #include <cstdlib>
@@ -34,6 +35,10 @@ static std::string read_all(const std::string& path) {
 }
 
 int main() {
+    if (!amr::test::require_target("R9KX5033WBB", "test_restore")) {
+        return 77;
+    }
+
     std::string root = tmpdir() + "/amr_restore_test_" + std::to_string(::getpid());
     std::string restore_dir = root + "_restored";
     std::string audit_path = tmpdir() + "/amr_restore_audit.log";

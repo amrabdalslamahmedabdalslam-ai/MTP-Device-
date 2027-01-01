@@ -74,6 +74,9 @@ add_executable(test_restore tests/test_restore.cpp)
 target_link_libraries(test_restore PRIVATE amr_core)
 add_test(NAME restore COMMAND test_restore)
 
+set_tests_properties(adb_module mtp_module backup_engine restore
+    PROPERTIES SKIP_RETURN_CODE 77)
+
 add_executable(amr_phase2_cli tools/amr_phase2_cli.cpp)
 target_link_libraries(amr_phase2_cli PRIVATE amr_core)
 
