@@ -1,29 +1,30 @@
 # MTP-Device-
 
-Building a device password recovery application without losing customer data
-
-## Status
-
-- [x] Phase 0 — Host environment verification (SM-T509 / Termux / BakaSU)
-- [x] Phase 1 — Core infrastructure (RootBridge, SafetyGate, AuditLog)
-- [ ] Phase 2 — USB enumeration + Boot mode detection  ← current
-- [ ] Phase 3 — ADB module (read-only)
-- [ ] Phase 4 — Fastboot module
-- [ ] Phase 5 — MTP module
-- [ ] Phase 6 — Backup engine
-- [ ] Phase 7 — Samsung Download
-- [ ] Phase 8 — Qualcomm EDL
-- [ ] Phase 9 — MediaTek BROM
-- [ ] Phase 10 — Unisoc FDL
+Workshop tool for Android device recovery without losing customer data.
+Runs on Samsung Galaxy Tab A7 (SM-T509) with Termux + BakaSU root.
 
 ## Build
 
-cmake -S . -B build
-cmake --build build
-cd build && ctest --output-on-failure
+    cmake -S . -B build && cmake --build build
+    cd build && ctest --output-on-failure
+
+## CLI (tools/amr.cpp)
+
+    amr detect [--verbose]
+    amr diag <customer_id> <serial>
+    amr mtp <serial> [--folders] [--files]
+    amr consent create|show|list|revoke
+    amr backup <consent_id> <password> <remote1> ...
+    amr verify <backup_dir> [password]
+    amr restore <backup_dir> <password> <target_dir>
+
+## Widgets
+
+    ~/.shortcuts/01-backup.sh
+    ~/.shortcuts/02-diag.sh
+    ~/.shortcuts/03-verify.sh
 
 ## Safety
 
-Hard denylist + consent-required + allowlist in include/amr/safety_gate.hpp.
-Customer context (customer_id, target_serial) is mandatory for any
-operation on customer devices.
+DENY is never bypassed by consent. Every operation logged (JSON Lines).
+See ARCHITECTURE.md and CHANGELOG.md.
