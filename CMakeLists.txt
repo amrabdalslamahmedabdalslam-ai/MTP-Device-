@@ -88,3 +88,6 @@ target_link_libraries(amr_phase5_cli PRIVATE amr_core)
 
 add_executable(amr_phase6_cli tools/amr_phase6_cli.cpp)
 target_link_libraries(amr_phase6_cli PRIVATE amr_core)
+
+add_executable(amr tools/amr.cpp)
+target_link_libraries(amr PRIVATE amr_core)
